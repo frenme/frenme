@@ -1,1 +1,1 @@
-I work on backend systems and spend most of my time on APIs, queues and databases.
+Egor, software engineer. Python every day, Go when speed matters.
